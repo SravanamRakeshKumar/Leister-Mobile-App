@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "614103178736",
+    "project_id": "lesiter-b1060",
+    "storage_bucket": "lesiter-b1060.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614103178736:android:6e5794e2cdcf654f845135",
+        "android_client_info": {
+          "package_name": "com.company.Leister"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrUnATglEfjFWLmtBoUuDI9REQjnCNHuU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614103178736:android:57ca23e8f1d119e2845135",
+        "android_client_info": {
+          "package_name": "com.example.leister_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrUnATglEfjFWLmtBoUuDI9REQjnCNHuU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
